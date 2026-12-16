@@ -3,55 +3,55 @@
     {
       "allocation": {
         "detail": "Allocation status; scanner activity is not independently verified",
-        "elapsed": "12-10:03:42",
+        "elapsed": "12-10:23:42",
         "job_id": "9295",
         "state": "RUNNING",
         "time_limit": "25-00:00:00"
       },
-      "completed_primes": 17184,
+      "completed_primes": 17196,
       "id": "whistler-ab",
       "job_name": "trinomials-2056289-six-ab",
       "lanes": [
         "whistler-a",
         "whistler-b"
       ],
-      "remaining_primes": 6534,
+      "remaining_primes": 6522,
       "total_primes": 23718
     },
     {
       "allocation": {
         "detail": "Allocation status; scanner activity is not independently verified",
-        "elapsed": "12-10:03:42",
+        "elapsed": "12-10:23:41",
         "job_id": "9296",
         "state": "RUNNING",
         "time_limit": "25-00:00:00"
       },
-      "completed_primes": 9914,
+      "completed_primes": 9921,
       "id": "whistler-cd",
       "job_name": "trinomials-2056289-six-cd",
       "lanes": [
         "whistler-c",
         "whistler-d"
       ],
-      "remaining_primes": 4303,
+      "remaining_primes": 4296,
       "total_primes": 14217
     },
     {
       "allocation": {
         "detail": "Allocation status; scanner activity is not independently verified",
-        "elapsed": "12-10:03:42",
+        "elapsed": "12-10:23:41",
         "job_id": "9297",
         "state": "RUNNING",
         "time_limit": "25-00:00:00"
       },
-      "completed_primes": 4083,
+      "completed_primes": 4090,
       "id": "whistler-ef",
       "job_name": "trinomials-2056289-six-ef",
       "lanes": [
         "whistler-e",
         "whistler-f"
       ],
-      "remaining_primes": 3053,
+      "remaining_primes": 3046,
       "total_primes": 7136
     }
   ],
@@ -61,10 +61,10 @@
     "Previously published rows may be retained when a saved source is unavailable or behind."
   ],
   "complete": false,
-  "completed_primes": 31181,
-  "completion_percent_by_prime_count": 69.182,
-  "data_updated_utc": "2026-12-16T06:44:44+00:00",
-  "first_unfinished_prime": 1441301,
+  "completed_primes": 31207,
+  "completion_percent_by_prime_count": 69.2396,
+  "data_updated_utc": "2026-12-16T07:04:47+00:00",
+  "first_unfinished_prime": 1441351,
   "global_interval": {
     "start": 1299791,
     "stop": 2056289
@@ -173,20 +173,11 @@
       "stop": 2056289
     }
   ],
-  "largest_completed_prime": 2034359,
+  "largest_completed_prime": 2034449,
   "largest_reported_N_p": 19,
   "machine": "whistler",
   "missing_primes": [
-    1441301,
-    1441309,
-    1441327,
-    1441331,
-    1441339,
-    1441343,
     1441351,
-    1441361,
-    1441367,
-    1441373,
     1441381,
     1441411,
     1441423,
@@ -3939,12 +3930,9 @@
     1494349,
     1494359,
     1494371,
-    1597369,
     1597381,
     1597411,
-    1597417,
     1597423,
-    1597433,
     1597441,
     1597447,
     1597451,
@@ -6711,10 +6699,7 @@
     1636469,
     1636501,
     1636513,
-    1714831,
     1714861,
-    1714891,
-    1714931,
     1714957,
     1714963,
     1715033,
@@ -8971,12 +8956,8 @@
     1747579,
     1747591,
     1747607,
-    1788271,
     1788361,
-    1788433,
-    1788439,
     1788487,
-    1788509,
     1788511,
     1788529,
     1788539,
@@ -11016,12 +10997,7 @@
     1841447,
     1984921,
     1985041,
-    1985047,
-    1985077,
     1985167,
-    1985189,
-    1985213,
-    1985219,
     1985227,
     1985237,
     1985239,
@@ -12592,11 +12568,9 @@
     2007661,
     2007679,
     2007697,
-    2034367,
     2034421,
     2034427,
     2034433,
-    2034449,
     2034457,
     2034481,
     2034491,
@@ -14072,13 +14046,35 @@
   "recent_saved_completions": [
     {
       "N_p": 15,
+      "a": 252,
+      "c": 86535,
+      "completed_utc": null,
+      "d": 1157,
+      "evidence": "saved row matched to DONE log",
+      "p": 2034367,
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
+      "shard": "whistler-f"
+    },
+    {
+      "N_p": 14,
+      "a": 139,
+      "c": 154714,
+      "completed_utc": null,
+      "d": 381,
+      "evidence": "saved row matched to DONE log",
+      "p": 2034449,
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
+      "shard": "whistler-f"
+    },
+    {
+      "N_p": 15,
       "a": 113,
       "c": 142697,
       "completed_utc": null,
       "d": 357,
       "evidence": "saved row matched to DONE log",
       "p": 2034343,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14089,7 +14085,7 @@
       "d": 371,
       "evidence": "saved row matched to DONE log",
       "p": 2034337,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14100,7 +14096,7 @@
       "d": 645,
       "evidence": "saved row matched to DONE log",
       "p": 2034359,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14111,7 +14107,7 @@
       "d": 841,
       "evidence": "saved row matched to DONE log",
       "p": 2034283,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14122,7 +14118,7 @@
       "d": 1336,
       "evidence": "saved row matched to DONE log",
       "p": 2034211,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14133,7 +14129,7 @@
       "d": 323,
       "evidence": "saved row matched to DONE log",
       "p": 2034181,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14144,7 +14140,7 @@
       "d": 1759,
       "evidence": "saved row matched to DONE log",
       "p": 2034317,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14155,7 +14151,7 @@
       "d": 1378,
       "evidence": "saved row matched to DONE log",
       "p": 2034061,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14166,7 +14162,7 @@
       "d": 1515,
       "evidence": "saved row matched to DONE log",
       "p": 2034217,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14177,7 +14173,7 @@
       "d": 506,
       "evidence": "saved row matched to DONE log",
       "p": 2034257,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14188,7 +14184,7 @@
       "d": 931,
       "evidence": "saved row matched to DONE log",
       "p": 2034269,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14199,7 +14195,7 @@
       "d": 317,
       "evidence": "saved row matched to DONE log",
       "p": 2034233,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14210,7 +14206,7 @@
       "d": 597,
       "evidence": "saved row matched to DONE log",
       "p": 2034239,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14221,7 +14217,7 @@
       "d": 616,
       "evidence": "saved row matched to DONE log",
       "p": 2034191,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14232,7 +14228,7 @@
       "d": 929,
       "evidence": "saved row matched to DONE log",
       "p": 2034103,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14243,7 +14239,7 @@
       "d": 1423,
       "evidence": "saved row matched to DONE log",
       "p": 2034209,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14254,7 +14250,7 @@
       "d": 806,
       "evidence": "saved row matched to DONE log",
       "p": 2034157,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14265,7 +14261,7 @@
       "d": 989,
       "evidence": "saved row matched to DONE log",
       "p": 2034161,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14276,7 +14272,7 @@
       "d": 404,
       "evidence": "saved row matched to DONE log",
       "p": 2034173,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
@@ -14287,19 +14283,41 @@
       "d": 396,
       "evidence": "saved row matched to DONE log",
       "p": 2034139,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
+      "saved_by_utc": "2026-12-16T07:04:47+00:00",
       "shard": "whistler-f"
     },
     {
       "N_p": 14,
-      "a": 175,
-      "c": 30513,
+      "a": 379,
+      "c": 161463,
       "completed_utc": null,
-      "d": 1426,
+      "d": 1699,
       "evidence": "saved row matched to DONE log",
-      "p": 2033971,
-      "saved_by_utc": "2026-12-16T06:44:44+00:00",
-      "shard": "whistler-f"
+      "p": 1714831,
+      "saved_by_utc": "2026-12-16T07:04:01+00:00",
+      "shard": "whistler-c"
+    },
+    {
+      "N_p": 14,
+      "a": 164,
+      "c": 117280,
+      "completed_utc": null,
+      "d": 581,
+      "evidence": "saved row matched to DONE log",
+      "p": 1714891,
+      "saved_by_utc": "2026-12-16T07:04:01+00:00",
+      "shard": "whistler-c"
+    },
+    {
+      "N_p": 15,
+      "a": 425,
+      "c": 1476,
+      "completed_utc": null,
+      "d": 3778,
+      "evidence": "saved row matched to DONE log",
+      "p": 1714931,
+      "saved_by_utc": "2026-12-16T07:04:01+00:00",
+      "shard": "whistler-c"
     },
     {
       "N_p": 14,
@@ -14309,7 +14327,7 @@
       "d": 751,
       "evidence": "saved row matched to DONE log",
       "p": 1714901,
-      "saved_by_utc": "2026-12-16T06:43:53+00:00",
+      "saved_by_utc": "2026-12-16T07:04:01+00:00",
       "shard": "whistler-c"
     },
     {
@@ -14320,7 +14338,7 @@
       "d": 825,
       "evidence": "saved row matched to DONE log",
       "p": 1714939,
-      "saved_by_utc": "2026-12-16T06:43:53+00:00",
+      "saved_by_utc": "2026-12-16T07:04:01+00:00",
       "shard": "whistler-c"
     },
     {
@@ -14331,7 +14349,7 @@
       "d": 1279,
       "evidence": "saved row matched to DONE log",
       "p": 1714919,
-      "saved_by_utc": "2026-12-16T06:43:53+00:00",
+      "saved_by_utc": "2026-12-16T07:04:01+00:00",
       "shard": "whistler-c"
     },
     {
@@ -14342,7 +14360,7 @@
       "d": 492,
       "evidence": "saved row matched to DONE log",
       "p": 1714871,
-      "saved_by_utc": "2026-12-16T06:43:53+00:00",
+      "saved_by_utc": "2026-12-16T07:04:01+00:00",
       "shard": "whistler-c"
     },
     {
@@ -14353,84 +14371,40 @@
       "d": 227,
       "evidence": "saved row matched to DONE log",
       "p": 1714819,
-      "saved_by_utc": "2026-12-16T06:43:53+00:00",
-      "shard": "whistler-c"
-    },
-    {
-      "N_p": 14,
-      "a": 35,
-      "c": 149294,
-      "completed_utc": null,
-      "d": 694,
-      "evidence": "saved row matched to DONE log",
-      "p": 1714849,
-      "saved_by_utc": "2026-12-16T06:43:53+00:00",
-      "shard": "whistler-c"
-    },
-    {
-      "N_p": 14,
-      "a": 2,
-      "c": 58908,
-      "completed_utc": null,
-      "d": 203,
-      "evidence": "saved row matched to DONE log",
-      "p": 1714837,
-      "saved_by_utc": "2026-12-16T06:43:53+00:00",
-      "shard": "whistler-c"
-    },
-    {
-      "N_p": 15,
-      "a": 920,
-      "c": 50488,
-      "completed_utc": null,
-      "d": 2321,
-      "evidence": "saved row matched to DONE log",
-      "p": 1714651,
-      "saved_by_utc": "2026-12-16T06:43:53+00:00",
-      "shard": "whistler-c"
-    },
-    {
-      "N_p": 14,
-      "a": 7,
-      "c": 202995,
-      "completed_utc": null,
-      "d": 431,
-      "evidence": "saved row matched to DONE log",
-      "p": 1714813,
-      "saved_by_utc": "2026-12-16T06:43:53+00:00",
+      "saved_by_utc": "2026-12-16T07:04:01+00:00",
       "shard": "whistler-c"
     }
   ],
   "release_id": "trinomials-2056289-20261203-six-v2",
-  "remaining_primes": 13890,
+  "remaining_primes": 13864,
   "schema_version": 4,
   "search_started_utc": "2026-11-24T22:26:43+00:00",
   "shards": [
     {
       "allocation": {
         "detail": "Allocation status; scanner activity is not independently verified",
-        "elapsed": "12-10:03:42",
+        "elapsed": "12-10:23:42",
         "job_id": "9295",
         "state": "RUNNING",
         "time_limit": "25-00:00:00"
       },
-      "completed_primes": 10013,
-      "current_invocation_elapsed_seconds": 1073012,
-      "current_invocation_measured_utc": "2026-12-16T06:43:32+00:00",
+      "completed_primes": 10022,
+      "current_invocation_elapsed_seconds": 1074212,
+      "current_invocation_measured_utc": "2026-12-16T07:03:46+00:00",
       "current_invocation_started_utc": "2026-12-03T20:43:30+00:00",
       "current_run_clock": {
-        "elapsed_seconds": 1073012,
-        "measured_utc": "2026-12-16T06:47:02+00:00",
+        "elapsed_seconds": 1074212,
+        "measured_utc": "2026-12-16T07:07:02+00:00",
         "note": "Wall time at this publication",
         "started_utc": "2026-12-03T20:43:30+00:00",
         "state": "running"
       },
       "cutoff": null,
-      "data_updated_utc": "2026-12-16T06:43:32+00:00",
+      "data_updated_utc": "2026-12-16T07:03:46+00:00",
       "diagnostics": [],
-      "elapsed_seconds": 1844416,
+      "elapsed_seconds": 1845616,
       "execution_interval": null,
-      "first_unfinished_prime": 1441301,
+      "first_unfinished_prime": 1441351,
       "group": "whistler-ab",
       "hostname": "math-whstlr-c01.artsci.tamu.edu",
       "id": "whistler-a",
@@ -14438,7 +14412,7 @@
       "lane": "whistler-a",
       "name": "whistler-a",
       "process": null,
-      "remaining_primes": 3762,
+      "remaining_primes": 3753,
       "retained_primes": 0,
       "scanner_interval": {
         "start": 1363891,
@@ -14449,7 +14423,7 @@
       "snapshot_job_id": "9295",
       "snapshot_state": "running",
       "source_present": true,
-      "source_updated_utc": "2026-12-16T06:43:32+00:00",
+      "source_updated_utc": "2026-12-16T07:03:46+00:00",
       "stale": false,
       "start": 1299791,
       "stop": 1494371,
@@ -14459,28 +14433,28 @@
     {
       "allocation": {
         "detail": "Allocation status; scanner activity is not independently verified",
-        "elapsed": "12-10:03:42",
+        "elapsed": "12-10:23:42",
         "job_id": "9295",
         "state": "RUNNING",
         "time_limit": "25-00:00:00"
       },
-      "completed_primes": 7171,
-      "current_invocation_elapsed_seconds": 1073013,
-      "current_invocation_measured_utc": "2026-12-16T06:38:29+00:00",
+      "completed_primes": 7174,
+      "current_invocation_elapsed_seconds": 1074213,
+      "current_invocation_measured_utc": "2026-12-16T06:58:40+00:00",
       "current_invocation_started_utc": "2026-12-03T20:43:29+00:00",
       "current_run_clock": {
-        "elapsed_seconds": 1073013,
-        "measured_utc": "2026-12-16T06:47:02+00:00",
+        "elapsed_seconds": 1074213,
+        "measured_utc": "2026-12-16T07:07:02+00:00",
         "note": "Wall time at this publication",
         "started_utc": "2026-12-03T20:43:29+00:00",
         "state": "running"
       },
       "cutoff": null,
-      "data_updated_utc": "2026-12-16T06:38:29+00:00",
+      "data_updated_utc": "2026-12-16T06:58:40+00:00",
       "diagnostics": [],
-      "elapsed_seconds": 1844419,
+      "elapsed_seconds": 1845619,
       "execution_interval": null,
-      "first_unfinished_prime": 1597369,
+      "first_unfinished_prime": 1597381,
       "group": "whistler-ab",
       "hostname": "math-whstlr-c02.artsci.tamu.edu",
       "id": "whistler-b",
@@ -14488,7 +14462,7 @@
       "lane": "whistler-b",
       "name": "whistler-b",
       "process": null,
-      "remaining_primes": 2772,
+      "remaining_primes": 2769,
       "retained_primes": 0,
       "scanner_interval": {
         "start": 1494373,
@@ -14499,7 +14473,7 @@
       "snapshot_job_id": "9295",
       "snapshot_state": "running",
       "source_present": true,
-      "source_updated_utc": "2026-12-16T06:38:29+00:00",
+      "source_updated_utc": "2026-12-16T06:58:40+00:00",
       "stale": false,
       "start": 1494372,
       "stop": 1636513,
@@ -14509,28 +14483,28 @@
     {
       "allocation": {
         "detail": "Allocation status; scanner activity is not independently verified",
-        "elapsed": "12-10:03:42",
+        "elapsed": "12-10:23:41",
         "job_id": "9296",
         "state": "RUNNING",
         "time_limit": "25-00:00:00"
       },
-      "completed_primes": 5451,
-      "current_invocation_elapsed_seconds": 1073013,
-      "current_invocation_measured_utc": "2026-12-16T06:43:53+00:00",
+      "completed_primes": 5454,
+      "current_invocation_elapsed_seconds": 1074213,
+      "current_invocation_measured_utc": "2026-12-16T07:04:01+00:00",
       "current_invocation_started_utc": "2026-12-03T20:43:29+00:00",
       "current_run_clock": {
-        "elapsed_seconds": 1073013,
-        "measured_utc": "2026-12-16T06:47:02+00:00",
+        "elapsed_seconds": 1074213,
+        "measured_utc": "2026-12-16T07:07:02+00:00",
         "note": "Wall time at this publication",
         "started_utc": "2026-12-03T20:43:29+00:00",
         "state": "running"
       },
       "cutoff": null,
-      "data_updated_utc": "2026-12-16T06:43:53+00:00",
+      "data_updated_utc": "2026-12-16T07:04:01+00:00",
       "diagnostics": [],
-      "elapsed_seconds": 1843429,
+      "elapsed_seconds": 1844629,
       "execution_interval": null,
-      "first_unfinished_prime": 1714831,
+      "first_unfinished_prime": 1714861,
       "group": "whistler-cd",
       "hostname": "math-whstlr-c03.artsci.tamu.edu",
       "id": "whistler-c",
@@ -14538,7 +14512,7 @@
       "lane": "whistler-c",
       "name": "whistler-c",
       "process": null,
-      "remaining_primes": 2260,
+      "remaining_primes": 2257,
       "retained_primes": 0,
       "scanner_interval": {
         "start": 1636529,
@@ -14549,7 +14523,7 @@
       "snapshot_job_id": "9296",
       "snapshot_state": "running",
       "source_present": true,
-      "source_updated_utc": "2026-12-16T06:43:53+00:00",
+      "source_updated_utc": "2026-12-16T07:04:01+00:00",
       "stale": false,
       "start": 1636514,
       "stop": 1747607,
@@ -14559,28 +14533,28 @@
     {
       "allocation": {
         "detail": "Allocation status; scanner activity is not independently verified",
-        "elapsed": "12-10:03:42",
+        "elapsed": "12-10:23:41",
         "job_id": "9296",
         "state": "RUNNING",
         "time_limit": "25-00:00:00"
       },
-      "completed_primes": 4463,
-      "current_invocation_elapsed_seconds": 1073013,
-      "current_invocation_measured_utc": "2026-12-16T06:40:54+00:00",
+      "completed_primes": 4467,
+      "current_invocation_elapsed_seconds": 1074213,
+      "current_invocation_measured_utc": "2026-12-16T07:01:01+00:00",
       "current_invocation_started_utc": "2026-12-03T20:43:29+00:00",
       "current_run_clock": {
-        "elapsed_seconds": 1073013,
-        "measured_utc": "2026-12-16T06:47:02+00:00",
+        "elapsed_seconds": 1074213,
+        "measured_utc": "2026-12-16T07:07:02+00:00",
         "note": "Wall time at this publication",
         "started_utc": "2026-12-03T20:43:29+00:00",
         "state": "running"
       },
       "cutoff": null,
-      "data_updated_utc": "2026-12-16T06:40:54+00:00",
+      "data_updated_utc": "2026-12-16T07:01:01+00:00",
       "diagnostics": [],
-      "elapsed_seconds": 1843429,
+      "elapsed_seconds": 1844629,
       "execution_interval": null,
-      "first_unfinished_prime": 1788271,
+      "first_unfinished_prime": 1788361,
       "group": "whistler-cd",
       "hostname": "math-whstlr-c04.artsci.tamu.edu",
       "id": "whistler-d",
@@ -14588,7 +14562,7 @@
       "lane": "whistler-d",
       "name": "whistler-d",
       "process": null,
-      "remaining_primes": 2043,
+      "remaining_primes": 2039,
       "retained_primes": 0,
       "scanner_interval": {
         "start": 1747619,
@@ -14599,7 +14573,7 @@
       "snapshot_job_id": "9296",
       "snapshot_state": "running",
       "source_present": true,
-      "source_updated_utc": "2026-12-16T06:40:54+00:00",
+      "source_updated_utc": "2026-12-16T07:01:01+00:00",
       "stale": false,
       "start": 1747608,
       "stop": 1841447,
@@ -14609,7 +14583,7 @@
     {
       "allocation": {
         "detail": "Allocation status; scanner activity is not independently verified",
-        "elapsed": "12-10:03:42",
+        "elapsed": "12-10:23:41",
         "job_id": "9297",
         "state": "RUNNING",
         "time_limit": "25-00:00:00"
@@ -14630,7 +14604,7 @@
       "diagnostics": [
         "Saved source has not been updated recently"
       ],
-      "elapsed_seconds": 1073087,
+      "elapsed_seconds": 1074287,
       "execution_interval": null,
       "first_unfinished_prime": null,
       "group": "whistler-ef",
@@ -14661,26 +14635,26 @@
     {
       "allocation": {
         "detail": "Allocation status; scanner activity is not independently verified",
-        "elapsed": "12-10:03:42",
+        "elapsed": "12-10:23:41",
         "job_id": "9297",
         "state": "RUNNING",
         "time_limit": "25-00:00:00"
       },
-      "completed_primes": 876,
-      "current_invocation_elapsed_seconds": 480719,
-      "current_invocation_measured_utc": "2026-12-16T06:39:53+00:00",
+      "completed_primes": 881,
+      "current_invocation_elapsed_seconds": 481919,
+      "current_invocation_measured_utc": "2026-12-16T06:59:54+00:00",
       "current_invocation_started_utc": "2026-12-10T17:15:03+00:00",
       "current_run_clock": {
-        "elapsed_seconds": 480719,
-        "measured_utc": "2026-12-16T06:47:02+00:00",
+        "elapsed_seconds": 481919,
+        "measured_utc": "2026-12-16T07:07:02+00:00",
         "note": "Wall time at this publication",
         "started_utc": "2026-12-10T17:15:03+00:00",
         "state": "running"
       },
       "cutoff": null,
-      "data_updated_utc": "2026-12-16T06:39:53+00:00",
+      "data_updated_utc": "2026-12-16T06:59:54+00:00",
       "diagnostics": [],
-      "elapsed_seconds": 1073087,
+      "elapsed_seconds": 1074287,
       "execution_interval": null,
       "first_unfinished_prime": 1984921,
       "group": "whistler-ef",
@@ -14690,7 +14664,7 @@
       "lane": "whistler-e",
       "name": "whistler-e-high",
       "process": null,
-      "remaining_primes": 1578,
+      "remaining_primes": 1573,
       "retained_primes": 0,
       "scanner_interval": {
         "start": 1972423,
@@ -14701,7 +14675,7 @@
       "snapshot_job_id": "9297",
       "snapshot_state": "running",
       "source_present": true,
-      "source_updated_utc": "2026-12-16T06:39:53+00:00",
+      "source_updated_utc": "2026-12-16T06:59:54+00:00",
       "stale": false,
       "start": 1972418,
       "stop": 2007697,
@@ -14711,28 +14685,28 @@
     {
       "allocation": {
         "detail": "Allocation status; scanner activity is not independently verified",
-        "elapsed": "12-10:03:42",
+        "elapsed": "12-10:23:41",
         "job_id": "9297",
         "state": "RUNNING",
         "time_limit": "25-00:00:00"
       },
-      "completed_primes": 1861,
-      "current_invocation_elapsed_seconds": 1073011,
-      "current_invocation_measured_utc": "2026-12-16T06:44:44+00:00",
+      "completed_primes": 1863,
+      "current_invocation_elapsed_seconds": 1074211,
+      "current_invocation_measured_utc": "2026-12-16T07:04:47+00:00",
       "current_invocation_started_utc": "2026-12-03T20:43:31+00:00",
       "current_run_clock": {
-        "elapsed_seconds": 1073011,
-        "measured_utc": "2026-12-16T06:47:02+00:00",
+        "elapsed_seconds": 1074211,
+        "measured_utc": "2026-12-16T07:07:02+00:00",
         "note": "Wall time at this publication",
         "started_utc": "2026-12-03T20:43:31+00:00",
         "state": "running"
       },
       "cutoff": null,
-      "data_updated_utc": "2026-12-16T06:44:44+00:00",
+      "data_updated_utc": "2026-12-16T07:04:47+00:00",
       "diagnostics": [],
-      "elapsed_seconds": 1073087,
+      "elapsed_seconds": 1074287,
       "execution_interval": null,
-      "first_unfinished_prime": 2034367,
+      "first_unfinished_prime": 2034421,
       "group": "whistler-ef",
       "hostname": "math-whstlr-c06.artsci.tamu.edu",
       "id": "whistler-f",
@@ -14740,7 +14714,7 @@
       "lane": "whistler-f",
       "name": "whistler-f",
       "process": null,
-      "remaining_primes": 1475,
+      "remaining_primes": 1473,
       "retained_primes": 0,
       "scanner_interval": {
         "start": 2007701,
@@ -14751,7 +14725,7 @@
       "snapshot_job_id": "9297",
       "snapshot_state": "running",
       "source_present": true,
-      "source_updated_utc": "2026-12-16T06:44:44+00:00",
+      "source_updated_utc": "2026-12-16T07:04:47+00:00",
       "stale": false,
       "start": 2007698,
       "stop": 2056289,
@@ -14761,5 +14735,5 @@
   ],
   "status": "Assignment incomplete; see saved-source and process status below.",
   "total_primes": 45071,
-  "updated_utc": "2026-12-16T06:47:02+00:00"
+  "updated_utc": "2026-12-16T07:07:02+00:00"
 }
